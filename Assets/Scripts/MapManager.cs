@@ -1,4 +1,4 @@
-using System.Diagnostics;
+
 using UnityEngine;
 using UnityEngine.Tilemaps;
 public class MapManager : MonoBehaviour
@@ -14,6 +14,9 @@ public class MapManager : MonoBehaviour
     [SerializeField]
     private GameObject playerPrefab;
 
+    [SerializeField]
+    private AreaExit[] areaExit;
+    public AreaExit[] AreaExit{ get { return areaExit; } }
     public static MapManager instance;
 
     void Awake ()
@@ -26,11 +29,16 @@ public class MapManager : MonoBehaviour
         }
         else
         player = FindPlayer();
+
+        if (Settings.isWarping)
+        {
+            MovePlayerToSpawnpoint();
+        }
     }
 
     void Start()
     {
-
+        
     }
     void Update()
     {
@@ -48,5 +56,12 @@ public class MapManager : MonoBehaviour
         player = playerObj.GetComponent<Player>();
 
         Settings.isNewGame = false;
+    }
+
+    private void MovePlayerToSpawnpoint()
+    {
+        int id = Settings.enterPointId;
+        player.transform.position = areaExit[id].SpawnPoint.transform.position;
+        Settings.isWarping = false;
     }
 }

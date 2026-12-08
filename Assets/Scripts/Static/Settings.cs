@@ -1,16 +1,9 @@
 using UnityEngine;
 
-public class Setting : MonoBehaviour
+public  static class Settings
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public static bool isNewGame = true;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public static int enterPointId;
+    public static bool isWarping = false;
 }
