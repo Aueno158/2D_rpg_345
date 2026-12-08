@@ -1,0 +1,52 @@
+using System.Diagnostics;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+public class MapManager : MonoBehaviour
+{
+    [SerializeField]
+    private Player player;
+    public Player Player{ get { return player; } }
+
+    [SerializeField]
+    private Tilemap theMap;
+    public Tilemap TheMap{ get { return theMap; } }
+
+    [SerializeField]
+    private GameObject playerPrefab;
+
+    public static MapManager instance;
+
+    void Awake ()
+    {
+        instance = this;
+
+        if (Settings.isNewGame)
+        {
+            GenaratePlayer();
+        }
+        else
+        player = FindPlayer();
+    }
+
+    void Start()
+    {
+
+    }
+    void Update()
+    {
+        
+    }
+
+    public Player FindPlayer()
+    {
+       return FindAnyObjectByType<Player>();
+    }
+
+    private void GenaratePlayer()
+    {
+        GameObject playerObj = Instantiate(playerPrefab);
+        player = playerObj.GetComponent<Player>();
+
+        Settings.isNewGame = false;
+    }
+}

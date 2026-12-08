@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 7861153799483183382}
   - component: {fileID: 5218684782908158633}
+  - component: {fileID: 3377543222908009333}
+  - component: {fileID: 9126375629151655011}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -91,3 +93,32 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &3377543222908009333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4224801274941211777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97f5a20a22acb48378467c9f4610e956, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraController
+  cam: {fileID: 0}
+  target: {fileID: 0}
+--- !u!114 &9126375629151655011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4224801274941211777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fce3197fa9834e38aa08ad772ebe070, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapManager
+  player: {fileID: 0}
+  theMap: {fileID: 0}
+  playerPrefab: {fileID: 4524929201218962728, guid: 58dd96c3540eb453d94592572cbd568e, type: 3}
