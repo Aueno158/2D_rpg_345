@@ -548,7 +548,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: character_
+      name: character_13
       rect:
         serializedVersion: 2
         x: 16
@@ -628,12 +628,12 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       4: -4124168217499134943
-      character_: -4060318028669273776
       character_0: 7152930139536384079
       character_1: -5725962078152895296
       character_10: -4656049468798845499
       character_11: 6237780861798913854
       character_12: -6780520195603233165
+      character_13: -4060318028669273776
       character_14: -6092953325292582070
       character_15: 8340156370037202746
       character_16: 6167071470516247665
