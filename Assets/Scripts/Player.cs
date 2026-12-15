@@ -1,5 +1,4 @@
 
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 public class Player : MonoBehaviour
@@ -47,6 +46,8 @@ public class Player : MonoBehaviour
 
     private void ClampPosition()
     {
+        Debug.Log(MapManager.instance);
+        Debug.Log(MapManager.instance.TheMap);
         Vector3 downLeft = MapManager.instance.TheMap.localBounds.min;
         Vector3 upRight = MapManager.instance.TheMap.localBounds.max;
 
