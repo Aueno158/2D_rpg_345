@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 public class Player : MonoBehaviour
@@ -20,9 +19,14 @@ public class Player : MonoBehaviour
 
     public static Player instance;
 
+    [SerializeField]
+    private bool canMove;
+    public bool CanMove { get { return canMove; } set { canMove = value; } }
+
     void Awake()
     {
         instance = this;
+        canMove = true;
     }
 
     void Start()
@@ -43,6 +47,9 @@ public class Player : MonoBehaviour
 
     private void Move()
     {
+        if (!canMove)
+            return;
+
         moveValue = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = moveValue * moveSpeed;
 

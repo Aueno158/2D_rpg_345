@@ -19,6 +19,10 @@ public class MapManager : MonoBehaviour
     public AreaExit[] AreaExit{ get { return areaExit; } }
     public static MapManager instance;
 
+    [SerializeField]
+    private Hero[] heroes;
+    public Hero[] Heroes{ get { return heroes; } set { heroes = value; } }
+
     void Awake ()
     {
         instance = this;
